@@ -135,15 +135,6 @@ Your smartwatch / mobile UI can send HTTP requests directly to the API using Bea
 - Disable server when not presenting
 - Consider VPN for remote access
 
-## Future Ideas
-
-- Swipe gestures
-- QR code pairing
-- Speaker notes sync
-- Timer / vibration alerts
-- WebSocket low-latency mode
-- Native desktop tray app
-
 ## License
 
 Use freely for personal and educational projects.
