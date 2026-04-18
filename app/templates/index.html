@@ -1,0 +1,27 @@
+<!DOCTYPE html>
+<html>
+<head>
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Presenter Remote</title>
+<link rel="stylesheet" href="/static/style.css">
+</head>
+<body>
+<h1>Presenter Remote</h1>
+<div class="grid">
+<button onclick="cmd('previous')">⬅ Prev</button>
+<button onclick="cmd('next')">Next ➡</button>
+<button class="full" onclick="cmd('start')">▶ Start</button>
+<button onclick="cmd('black')">⬛ Black</button>
+<button onclick="cmd('end')">⏹ End</button>
+</div>
+<p id="status">Ready</p>
+<script>
+const token = new URLSearchParams(location.search).get('token') || 'change-me-1234';
+async function cmd(action){
+ const r = await fetch('/api/command/'+action,{method:'POST',headers:{'x-token':token}});
+ const j = await r.json();
+ document.getElementById('status').innerText = j.message;
+}
+</script>
+</body>
+</html>

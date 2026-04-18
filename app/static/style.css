@@ -1,0 +1,5 @@
+body{font-family:Arial,sans-serif;background:#111;color:#fff;text-align:center;padding:20px}
+h1{font-size:28px}
+.grid{display:grid;grid-template-columns:1fr 1fr;gap:12px;max-width:420px;margin:0 auto}
+button{height:78px;font-size:22px;border:none;border-radius:16px}
+.full{grid-column:1/3}
